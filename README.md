@@ -1,48 +1,62 @@
+<div align="center">
+
 # weBasis · `>_`
 
-Un laboratorio web minimalista y altamente personalizable para que **diseñadores**
-se introduzcan al desarrollo web experimentando con **HTML, CSS y JavaScript**.
+**A minimalist, Teenage Engineering-inspired interactive web playground for designers learning HTML, CSS, and JavaScript.**
 
-## Cómo abrirlo
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://webasis.vercel.app)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-ff5300?style=flat-square)](#)
+[![Vanilla JS](https://img.shields.io/badge/Vanilla-HTML%20%7C%20CSS%20%7C%20JS-ffd400?style=flat-square&logo=javascript&logoColor=black)](#)
+[![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
 
-No necesita instalación ni servidor: abre `index.html` en cualquier navegador
-(doble clic) y listo.
+**English** · [Español](docs/README.es.md)
 
-## Qué incluye
-
-| Sección | Qué hace |
-|---|---|
-| **01 · HTML** | Editor con vista previa en vivo y 5 mini-lecciones. |
-| **02 · CSS** | Controles visuales que generan el código CSS en tiempo real. |
-| **03 · JavaScript** | Editor con consola, zona de pruebas DOM y ⌘/Ctrl + Enter. |
-| **04 · Aprender** | Lista curada de documentación: MDN, javascript.info, Flexbox Froggy… |
-
-Todo invita a tocar: edita, mueve, ejecuta. Una zona de juegos, no una clase.
-
-## Diseño
-
-Estética **Teenage Engineering** — primo hermano de [OC-1 STUDIO](https://github.com/Lott-Campuzano/oc1-studio) —
-manteniendo el espíritu editorial de revista:
-
-- **Tipografía**: JetBrains Mono para titulares, etiquetas y texto resaltado; Helvetica para el resto.
-- **Los acentos del OP-1**: naranja `#ff5300`, azul `#00a8ff`, amarillo `#ffd400` para JavaScript y blanco `#f0f0f0`, sobre blanco hueso y tinta grafito. Puntos de color como marcadores de sección.
-- **Temas AUTO → DARK → LIGHT**: en `AUTO` la página sigue `prefers-color-scheme` y reacciona en vivo cuando cambias la apariencia de tu sistema (botón en la esquina, persistente).
-- **Aparición al hacer scroll** con `IntersectionObserver`; respeta `prefers-reduced-motion`.
-- **Personalización**: tema, acento, tipografía, esquinas y tamaño base; todo se guarda en `localStorage`.
-- Cero dependencias, cero build: ábrelo y funciona.
-
-Los editores y el estilo del playground también se autoguardan.
-
-## Estructura
-
-```
-index.html   → estructura de la página
-styles.css   → estilos (variables CSS)
-app.js       → playgrounds, lecciones y personalización
-```
-
-Sin dependencias ni frameworks. Las fuentes de titulares cargan desde Google Fonts (con fallback monoespaciada si no hay red).
+</div>
 
 ---
 
-Hecho con amor por **Lott Campuzano** y **OpenCode** ♥
+## Quick Start
+
+**Live playground:** [webasis.vercel.app](https://webasis.vercel.app)
+
+No build step, no server, and zero dependencies — double-click `index.html` in any browser and start experimenting:
+
+```bash
+git clone https://github.com/Lott-Campuzano/webasis.git
+cd webasis
+# Open index.html directly in your browser
+```
+
+## What's Inside
+
+| Section | What it does |
+| --- | --- |
+| **01 · HTML** | Live preview editor with 5 hands-on mini-lessons. |
+| **02 · CSS** | Visual controls that generate live CSS code in real time. |
+| **03 · JavaScript** | Code editor with built-in console, DOM sandbox, and `⌘/Ctrl + Enter` execution. |
+| **04 · Learn** | Curated documentation directory: MDN, javascript.info, Flexbox Froggy, and more. |
+
+Everything invites direct play: edit, tweak, run. A playground, not a lecture.
+
+## Design Philosophy
+
+Built with a **Teenage Engineering** editorial aesthetic — sibling project to [OC-1 STUDIO](https://github.com/Lott-Campuzano/oc1-studio):
+
+- **Typography:** JetBrains Mono for headings, labels, and highlights; Helvetica for body copy (with system monospace fallback offline).
+- **OP-1 Accent System:** Orange `#ff5300`, Blue `#00a8ff`, Yellow `#ffd400` (JavaScript), and White `#f0f0f0` over bone white and graphite ink, with color dots as section markers.
+- **AUTO → DARK → LIGHT Themes:** Follows `prefers-color-scheme` live in `AUTO` mode, persisted locally via a corner toggle.
+- **Scroll Reveals:** Powered by `IntersectionObserver` while respecting `prefers-reduced-motion`.
+- **Full Persistence:** Theme, accent, typography, border radius, base size, and editor buffers auto-save in `localStorage`.
+
+## Structure
+
+```text
+webasis/
+├── index.html   # Page structure & interactive sections
+├── styles.css   # Design tokens & responsive styling
+└── app.js       # Playgrounds, lessons & theme customization
+```
+
+## License
+
+MIT © 2026 [Lott Campuzano](https://github.com/Lott-Campuzano) — Made with love by **Lott Campuzano** and **OpenCode**.
