@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="96" height="96" alt="weBasis" /></p>
+
 # weBasis · `>_`
 
 [English](#english) · [Español](#español) · [Live Demo](https://webasis.vercel.app)

@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>weBasis · HTML, CSS y JavaScript para diseñadores</title>
   <meta name="description" content="Un laboratorio minimalista para que diseñadores experimenten con HTML, CSS y JavaScript: edita y mira el resultado al instante.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121212'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff5300'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
 </head>
@@ -16,7 +16,7 @@
 
 <header class="topbar">
   <div class="container topbar-inner">
-    <a class="brand" href="#top">weBasis</a>
+    <a class="brand" href="#top"><img src="icon.svg" alt="" width="28" height="28" class="brand-icon"><span>weBasis</span><span class="brand-badge">DOCS</span></a>
     <nav class="nav" aria-label="Secciones">
       <a href="#html" data-section="html">HTML</a>
       <a href="#css" data-section="css">CSS</a>
@@ -32,11 +32,24 @@
   </div>
 </header>
 
-<main id="top">
+<div class="docs-shell container">
+<aside class="docs-sidebar" aria-label="Índice de la guía">
+  <p class="sidebar-group">Empezar</p>
+  <a href="#top" class="sidebar-link is-active">Introducción</a>
+  <p class="sidebar-group">Laboratorios en vivo</p>
+  <a href="#html" class="sidebar-link"><span class="sb-num">01</span>HTML · Estructura</a>
+  <a href="#css" class="sidebar-link"><span class="sb-num">02</span>CSS · Diseño y forma</a>
+  <a href="#js" class="sidebar-link"><span class="sb-num">03</span>JavaScript · Lógica</a>
+  <p class="sidebar-group">Referencia</p>
+  <a href="#docs" class="sidebar-link"><span class="sb-num">04</span>Aprender más</a>
+</aside>
+<main id="top" class="docs-main">
 
   <!-- ══════════ Portada ══════════ -->
   <section class="hero container">
+    <p class="hero-kicker">HTML · CSS · JavaScript — Laboratorio interactivo</p>
     <h1>Un sitio seguro para <em>romper</em> cosas</h1>
+    <p class="hero-sub">Documentación práctica estilo guía moderna: edita el código, mueve los controles y observa el resultado en el momento.</p>
     <div class="hero-actions">
       <a class="btn" href="#html">Empezar con HTML ↓</a>
     </div>
@@ -246,6 +259,7 @@
     </div>
   </section>
 </main>
+</div>
 
 <footer class="footer">
   <div class="container">
