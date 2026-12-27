@@ -58,6 +58,14 @@ Made with love by **Lott Campuzano** and **OpenCode** ♥
 
 <a id="español"></a>
 
+### Documentation & Help
+
+- **Full manual (Getting Started → Troubleshooting):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Interactive Help page:** <https://webasis.vercel.app/ayuda.html>
+- **Contact (only official channels):**
+  - Open a GitHub Issue: <https://github.com/Lott-Campuzano/webasis/issues/new>
+  - Email: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
+
 ## Español
 
 Un laboratorio web minimalista y altamente personalizable para que **diseñadores** se introduzcan al desarrollo web experimentando con **HTML, CSS y JavaScript**.
@@ -103,3 +111,11 @@ app.js       → playgrounds, lecciones y personalización
 Sin dependencias ni frameworks. Las fuentes de titulares cargan desde Google Fonts (con fallback monoespaciada si no hay red).
 
 Hecho con amor por **Lott Campuzano** y **OpenCode** ♥
+
+### Documentación y Ayuda
+
+- **Manual completo (Getting Started → Problemas y soluciones):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Página de ayuda interactiva:** <https://webasis.vercel.app/ayuda.html>
+- **Contacto (únicos medios oficiales):**
+  - Abrir un Issue en GitHub: <https://github.com/Lott-Campuzano/webasis/issues/new>
+  - Correo electrónico: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
