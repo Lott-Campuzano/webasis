@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="weBasis — Mechanical Keycap Chacana Prompt">
+  <!-- Sculpted mechanical keycap inspired by Lott's keyboard shot (Drive) + Arch Chacana razor-angular ribbon geometry -->
+  <!-- Hard ink base silhouette with subtle dark-mode rim -->
+  <path d="M16 24C16 17.4 21.4 12 28 12h72c6.6 0 12 5.4 12 12v80c0 6.6-5.4 12-12 12H28c-6.6 0-12-5.4-12-12V24z" fill="#0F1115" stroke="#3B4150" stroke-width="2.2"/>
+  <!-- Beveled obsidian keycap skirts (left/bottom/right facets) -->
+  <polygon points="18,22 30,28 30,90 18,108" fill="#232730"/>
+  <polygon points="110,22 98,28 98,90 110,108" fill="#161920"/>
+  <polygon points="18,108 30,90 98,90 110,108" fill="#0A0C10"/>
+  <!-- Top concave keycap deck in stark bone-white -->
+  <rect x="26" y="20" width="76" height="70" rx="8" fill="#F5F3EC" stroke="#0F1115" stroke-width="4"/>
+  <!-- Razor-angular continuous ribbon prompt ">" fused with Chacana diamond loop (direct nod to Lott's Arch Chacana study) -->
+  <path d="M37 41L56 55L37 69L44 76L69 55L44 34Z" fill="#C8102E"/>
+  <!-- Interlocking stepped ochre & cobalt accent strips (Chimú triad) -->
+  <polygon points="44,76 69,55 64,51 39,72" fill="#D9A726"/>
+  <polygon points="44,34 69,55 64,59 39,38" fill="#1B5599" opacity="0.22"/>
+  <!-- Stepped Chacana underscore cursor block + sub-legend -->
+  <path d="M68 67h23v10H68z" fill="#0F1115"/>
+  <rect x="74" y="61" width="11" height="6" fill="#1B5599"/>
+  <!-- Tiny industrial key legend dot on front skirt -->
+  <rect x="44" y="97" width="40" height="4.5" rx="2" fill="#F5F3EC" opacity="0.85"/>
+  <circle cx="94" cy="99" r="3" fill="#C8102E"/>
+</svg>

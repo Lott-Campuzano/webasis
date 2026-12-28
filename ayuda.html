@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayuda y solución de problemas · weBasis</title>
+  <meta name="description" content="Centro de ayuda y solución de problemas de weBasis: inicio rápido, laboratorios HTML/CSS/JS, ajustes y canales oficiales de contacto.">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="help.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html"><img src="icon.svg" alt="" width="28" height="28" class="brand-icon"><span>weBasis</span><span class="brand-badge">DOCS</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="index.html#html">HTML</a>
+      <a href="index.html#css">CSS</a>
+      <a href="index.html#js">JavaScript</a>
+      <a href="index.html#docs">Aprender</a>
+      <a href="ayuda.html" aria-current="page">Ayuda</a>
+    </nav>
+    <div class="topbar-actions">
+      <button id="theme-cycle" class="theme-btn" type="button" title="Cambiar tema claro/oscuro">
+        <span class="dot dot-green" id="theme-dot"></span><span id="theme-label">LIGHT</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="container help-page">
+  <section class="help-hero">
+    <p class="hero-kicker">Autoservicio · Guía de laboratorio</p>
+    <h1>Ayuda y solución de problemas</h1>
+    <p class="hero-sub">Resuelve dudas sobre los laboratorios de HTML, CSS y JavaScript, el panel de personalización y los únicos canales oficiales de contacto.</p>
+    <div class="help-pills">
+      <a href="#primeros-pasos">Primeros pasos</a>
+      <a href="#problemas">Problemas comunes</a>
+      <a href="#autodiagnostico">Autodiagnóstico</a>
+      <a href="#contacto">Contacto oficial</a>
+      <a href="https://github.com/Lott-Campuzano/webasis/blob/main/docs/DOCUMENTACION.md" target="_blank" rel="noopener noreferrer">Manual completo ↗</a>
+    </div>
+  </section>
+
+  <section class="help-section" id="primeros-pasos">
+    <h2>Primeros pasos (Getting Started)</h2>
+    <pre class="help-code"><code>git clone https://github.com/Lott-Campuzano/webasis.git
+cd webasis
+python3 -m http.server 4173</code></pre>
+  </section>
+
+  <section class="help-section" id="problemas">
+    <h2>Problemas comunes y soluciones</h2>
+    <div class="help-toolbar">
+      <label class="sr-only" for="help-filter">Filtrar problemas de weBasis</label>
+      <input id="help-filter" class="help-search" type="search" placeholder="Filtrar: vista previa, tema, Poppins, localStorage, móvil…" autocomplete="off">
+      <button id="help-clear" class="btn small" type="button">Limpiar</button>
+      <p id="help-count" class="help-count" aria-live="polite">6 soluciones disponibles</p>
+    </div>
+    <div class="help-list">
+      <details class="help-item" data-help-item open>
+        <summary>La vista previa en vivo no actualiza al editar</summary>
+        <div class="help-item-body"><p>Revisa que no falte cerrar una etiqueta HTML, llave CSS o comilla JS. Si se bloqueó, recarga la página para restaurar el ejemplo inicial.</p></div>
+      </details>
+      <details class="help-item" data-help-item>
+        <summary>Los ajustes de // Personalizar no se guardan</summary>
+        <div class="help-item-body"><p>En navegación privada <code>localStorage</code> se borra al cerrar. Usa una pestaña normal y, si algún valor se ve raro, pulsa <strong>↺ Restablecer todo</strong>.</p></div>
+      </details>
+      <details class="help-item" data-help-item>
+        <summary>La fuente Poppins no carga al abrir con file://</summary>
+        <div class="help-item-body"><p>Sirve la carpeta con <code>python3 -m http.server 4173</code> para evitar restricciones CORS sobre archivos <code>.woff2</code> locales.</p></div>
+      </details>
+      <details class="help-item" data-help-item>
+        <summary>El tema AUTO no coincide con el sistema</summary>
+        <div class="help-item-body"><p>Pulsa el botón superior para alternar manualmente entre <code>CLARO</code> y <code>OSCURO</code>.</p></div>
+      </details>
+      <details class="help-item" data-help-item>
+        <summary>Bloques de código muy largos en móvil</summary>
+        <div class="help-item-body"><p>Desliza horizontalmente sobre la caja de código; el layout principal mantiene el ancho de pantalla.</p></div>
+      </details>
+      <details class="help-item" data-help-item>
+        <summary>Los enlaces externos de "Aprender más" no abren sin red</summary>
+        <div class="help-item-body"><p>Los laboratorios internos funcionan sin conexión; los sitios externos (MDN, Flexbox Froggy, etc.) requieren internet.</p></div>
+      </details>
+    </div>
+    <p id="help-empty" class="help-empty" hidden>No hay coincidencias con ese filtro. Prueba otro término o abre un Issue en GitHub.</p>
+  </section>
+
+  <section class="help-section" id="autodiagnostico">
+    <h2>Checklist de autodiagnóstico</h2>
+    <ol class="help-checklist">
+      <li>Abre weBasis mediante <code>http://localhost:4173</code> o <code>https://webasis.vercel.app</code>.</li>
+      <li>Comprueba que tu código editado no tenga etiquetas o comillas sin cerrar.</li>
+      <li>Usa <strong>↺ Restablecer todo</strong> dentro de <code>// Personalizar</code>.</li>
+      <li>Revisa la consola del navegador (<code>F12</code>) si algo no responde.</li>
+      <li>Prueba en ventana limpia sin extensiones bloqueadoras.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="contacto">
+    <h2>Contacto oficial</h2>
+    <p class="help-muted">Los únicos medios de contacto oficiales de weBasis son GitHub Issues y correo electrónico.</p>
+    <div class="help-contact-grid">
+      <article class="help-contact-card">
+        <h3>Abrir un Issue en GitHub</h3>
+        <p>Reporta fallos reproducibles o ideas de nuevos retos/laboratorios.</p>
+        <a class="btn small" href="https://github.com/Lott-Campuzano/webasis/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue ↗</a>
+      </article>
+      <article class="help-contact-card">
+        <h3>Escribir por correo</h3>
+        <p>Contacto directo para consultas privadas sobre weBasis.</p>
+        <a class="btn small ghost" href="mailto:lott-campuzano@proton.me?subject=%5Bwebasis%5D%20Ayuda">lott-campuzano@proton.me</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="foot-main"><strong>weBasis</strong> · Laboratorio abierto de HTML, CSS y JavaScript</p>
+    <p class="foot-links">
+      <a href="index.html">Inicio</a> ·
+      <a href="ayuda.html" aria-current="page">Ayuda</a> ·
+      <a href="https://github.com/Lott-Campuzano/webasis/blob/main/docs/DOCUMENTACION.md" target="_blank" rel="noopener noreferrer">Documentación ↗</a> ·
+      <a href="https://github.com/Lott-Campuzano/webasis/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue ↗</a> ·
+      <a href="mailto:lott-campuzano@proton.me">lott-campuzano@proton.me</a>
+    </p>
+    <p class="foot-signature">Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

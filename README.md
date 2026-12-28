@@ -20,6 +20,9 @@
 **Live sandbox:** [webasis.vercel.app](https://webasis.vercel.app)
 
 No npm, no bundler, no server. Clone it and double-click `index.html`:
+### Diseño
+
+Estética **Teenage Engineering** — primo hermano de [OC-1 STUDIO](https://github.com/Lott-Campuzano/oc1-studio) — manteniendo el espíritu editorial de revista:
 
 ```bash
 git clone https://github.com/Lott-Campuzano/webasis.git
@@ -28,14 +31,13 @@ cd webasis
 
 ## What's inside
 
-| Section | What you can poke at |
-| --- | --- |
-| **01 · HTML** | Live preview editor with 5 short hands-on mini-lessons |
-| **02 · CSS** | Visual sliders and controls that spit out live CSS |
-| **03 · JavaScript** | Editor, built-in console, DOM sandbox, and `⌘/Ctrl + Enter` to run |
-| **04 · Learn** | Good links worth bookmarking (MDN, javascript.info, Flexbox Froggy...) |
+### Estructura
 
-Everything is meant to be broken, tweaked, and re-run.
+```text
+index.html   → estructura de la página
+styles.css   → estilos (variables CSS)
+app.js       → playgrounds, lecciones y personalización
+```
 
 ## Design notes
 
